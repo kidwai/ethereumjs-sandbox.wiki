@@ -25,22 +25,7 @@ To keep things simple for now, we will start a private network to see the basic 
       "alloc": {}
     }
 ```
----
-**_todo_**
 
-The parameter summary is as follows.
-
-* nonce:
-* timestamp:
-* parentHash:
-* extraData:
-* gasLimit:
-* difficulty:
-* mixHash: 
-* coinbase:
-* alloc:
-
----
 
 Future blocks will contain more fields, but this is sufficient for initialization. 
 
